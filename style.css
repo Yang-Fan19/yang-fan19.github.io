@@ -134,3 +134,13 @@ footer {
 .entry .what .venue { font-style: italic; font-size: 0.95rem; }
 .entry .what b { color: var(--ink); font-weight: 600; }
 .entry .what .tag { display: inline-block; font-style: normal; }
+
+p a {
+  color: #1a5fb4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  border-bottom: none;
+}
+p a:hover {
+  color: #c2410c;
+}
