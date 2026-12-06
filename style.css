@@ -128,3 +128,9 @@ footer {
   .links { justify-content: center; }
   .entry { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* Author line + venue on separate lines in talk entries */
+.entry .what span { display: block; }
+.entry .what .venue { font-style: italic; font-size: 0.95rem; }
+.entry .what b { color: var(--ink); font-weight: 600; }
+.entry .what .tag { display: inline-block; font-style: normal; }
